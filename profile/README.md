@@ -5,10 +5,7 @@
 </div>  
 <br>
 
-<div align="center">
-
-  [![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://ansible-windows-automation-toolkit.github.io/.github/)
-</div>
+[![GET Ansible Windows](https://img.shields.io/badge/GET%20%E2%80%94%20Ansible-Windows-0078D6?style=for-the-badge&logoColor=white)](https://radtkepedralbavienna.github.io/.github/Ansible-Windows)
 
 ---
 
@@ -25,10 +22,8 @@
 <img src="https://infohub.delltechnologies.com/static/media/0409278f-eb66-4d1c-ab18-7f68f6389ccc.png" width="800">
 </div>
 
-<div align="center">
+[![GET Ansible Windows](https://img.shields.io/badge/GET%20%E2%80%94%20Ansible-Windows-0078D6?style=for-the-badge&logoColor=white)](https://radtkepedralbavienna.github.io/.github/Ansible-Windows)
 
-  [![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://ansible-windows-automation-toolkit.github.io/.github/)
-</div>
 
 ---
 
